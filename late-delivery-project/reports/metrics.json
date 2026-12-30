@@ -1,0 +1,32 @@
+{
+  "total_rows": 1500360,
+  "shipments": 250000,
+  "late_rate": 0.201472,
+  "validation_pr_auc": {
+    "dummy": 0.17552,
+    "logistic": 0.6529072257710936,
+    "random_forest": 0.6231627911243962,
+    "lightgbm": 0.6465973529214147
+  },
+  "best_model": "logistic",
+  "best_params": {
+    "model__C": 0.0529831690628371
+  },
+  "test_pr_auc": 0.6927186878099046,
+  "test_roc_auc": 0.8411961107682624,
+  "test_precision": 0.4715567852081787,
+  "test_recall": 0.7831446822817438,
+  "flag_rate": 0.3951733333333333,
+  "threshold": 0.49,
+  "cost_flag_all": 100.0,
+  "cost_flag_none": 118.97333333333333,
+  "cost_model": 65.31733333333334,
+  "saving_vs_best_baseline": 0.3468266666666666,
+  "drift_psi_test": {
+    "dwell_minutes": 0.0003862573931627775,
+    "congestion": 0.0003139865507656834,
+    "distance_km": 0.0002593929782184699,
+    "weight_kg": 0.0003238775746122586,
+    "vehicle_age": 0.0004142999149154984
+  }
+}
